@@ -1,0 +1,14 @@
+{
+  "controller": {
+    "version": "1.0.0",
+    "url": "https://github.com/powerguardianOS/powerguardian-updates/releases/download/controller-1.0.0/controller_1.0.0.tar.gz",
+    "checksum": "sha256:TODO_CONTROLLER_CHECKSUM",
+    "release_notes": "Initial PowerGuardian Controller v1.0.0"
+  },
+  "connector": {
+    "version": "1.0.0",
+    "url": "https://github.com/powerguardianOS/powerguardian-updates/releases/download/connector-1.0.0/connector_1.0.0.tar.gz",
+    "checksum": "sha256:TODO_CONNECTOR_CHECKSUM",
+    "release_notes": "Initial PowerGuardian Connector v1.0.0"
+  }
+}
